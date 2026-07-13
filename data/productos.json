@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "nombre": "The Warning",
+    "precio": 155,
+    "img": "./img/warning.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Paramore",
+    "precio": 162,
+    "img": "./img/paramore.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Wet Leg",
+    "precio": 165,
+    "img": "./img/wetleg.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "1915",
+    "precio": 105,
+    "img": "./img/bandera.jpg"
+  }
+]
